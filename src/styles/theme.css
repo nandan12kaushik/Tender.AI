@@ -1,0 +1,163 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 15px;
+
+  /* Light Theme */
+  --background: #f8fafc;
+  --foreground: #111827;
+
+  --card: #ffffff;
+  --card-foreground: #111827;
+
+  --popover: #ffffff;
+  --popover-foreground: #111827;
+
+  --primary: #7c3aed;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f3f4f6;
+  --secondary-foreground: #374151;
+
+  --muted: #eef2f7;
+  --muted-foreground: #6b7280;
+
+  --accent: #ede9fe;
+  --accent-foreground: #4c1d95;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --border: #e5e7eb;
+
+  --input: #ffffff;
+  --input-background: #ffffff;
+
+  --switch-background: #d1d5db;
+
+  --ring: #7c3aed;
+
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+
+  --radius: 0.75rem;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: #111827;
+  --sidebar-primary: #7c3aed;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f3f4f6;
+  --sidebar-accent-foreground: #111827;
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: #7c3aed;
+}
+.dark {
+  /* Dark Theme */
+  --background: #0a0f1f;
+  --foreground: #e8eaf0;
+
+  --card: #0c1428;
+  --card-foreground: #e8eaf0;
+
+  --popover: #0c1428;
+  --popover-foreground: #e8eaf0;
+
+  --primary: primary;
+  --primary-foreground: var(--primary-foreground);
+
+  --secondary: #111d36;
+  --secondary-foreground: #a8b4cc;
+
+  --muted: #0f1a30;
+  --muted-foreground: #6b7a99;
+
+  --accent: #1a2a4a;
+  --accent-foreground: #e8eaf0;
+
+  --destructive: #e53e3e;
+  --destructive-foreground: #ffffff;
+
+  --border: rgba(255,255,255,0.08);
+
+  --input: transparent;
+  --input-background: #111d36;
+
+  --switch-background: #1a2a4a;
+
+  --ring: primary;
+
+  --sidebar: #0c1428;
+  --sidebar-foreground: #e8eaf0;
+  --sidebar-primary: primary;
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: #1a2a4a;
+  --sidebar-accent-foreground: #e8eaf0;
+  --sidebar-border: rgba(255,255,255,0.08);
+  --sidebar-ring: primary;
+}
+@layer base {
+
+* {
+  border-color: var(--border);
+  outline-color: var(--ring);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/**
+
+Default typography styles for HTML elements (h1-h4, p, label, button, input).
+
+These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+*/
+
+
+html {
+font-size: var(--font-size);
+}
+
+h1 {
+font-size: var(--text-2xl);
+font-weight: var(--font-weight-medium);
+line-height: 1.5;
+}
+
+h2 {
+font-size: var(--text-xl);
+font-weight: var(--font-weight-medium);
+line-height: 1.5;
+}
+
+h3 {
+font-size: var(--text-lg);
+font-weight: var(--font-weight-medium);
+line-height: 1.5;
+}
+
+h4 {
+font-size: var(--text-base);
+font-weight: var(--font-weight-medium);
+line-height: 1.5;
+}
+
+label {
+font-size: var(--text-base);
+font-weight: var(--font-weight-medium);
+line-height: 1.5;
+}
+
+button {
+font-size: var(--text-base);
+font-weight: var(--font-weight-medium);
+line-height: 1.5;
+}
+
+input {
+font-size: var(--text-base);
+font-weight: var(--font-weight-normal);
+line-height: 1.5;
+}
+}
